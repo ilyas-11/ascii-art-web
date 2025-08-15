@@ -1,0 +1,19 @@
+<!-- Error page template for displaying error messages -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>page error</title>
+    <!-- Link to external CSS file for styling -->
+    <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+    <!-- Display the error status code -->
+    <h2>{{.Status}}</h2>
+    <!-- Display the error message -->
+    <p>{{.Message}}</p>
+    <!-- Link to return to the home page -->
+    <a href="/">Return to home</a>
+    <br>
+    <br>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!-- Main HTML page for ASCII Art web app -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Print ascii-art</title>
+    <!-- Link to external CSS file for styling -->
+    <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+    <!-- Form for submitting text and selecting font -->
+    <form action="/ascii-art"  method="post">
+        <a>Please chosse a font:</a>
+        <!-- Dropdown to select font style -->
+        <select name="mySelect">
+        <option value="standard">standard</option>
+        <option value="shadow">shadow</option>
+        <option value="thinkertoy">thinkertoy</option>
+    </select id="myselect">
+    <br>
+    <br>
+    <!-- Textarea for user input -->
+    <textarea id="inputText" name="name" maxlength="10000" placeholder="Type Something (max 10000 chars)"></textarea>
+    <br><br>
+        <button type="submit">Submit</button>
+    </form>
+    <!-- Display ASCII art result here -->
+    <pre>{{.}}</pre>
+    <!-- Welcome message -->
+    <p>Welcome to your dynamic web page.</p>
+</body>
+</html>
